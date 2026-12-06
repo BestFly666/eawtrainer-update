@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
-  "url": "https://pan.baidu.com/s/5mXP29dF_tfdu4ZQLko2UWQ",
-  "notes": "新增建造折扣：银河征服下单按折扣扣款，取消退款等于已付；瞬时建造只对所选方生效；快捷键重排并补齐技能冷却/建造折扣；启动自动检查更新；作弊页两列紧凑布局。"
+  "version": "0.5.1",
+  "url": "https://github.com/BestFly666/EmpireAtWarTrainer/releases/download/v0.5.1/EmpireAtWarTrainer-v0.5.1.zip",
+  "notes": "修复太空遭遇战「快速建造」失效；「瞬时建造」更名为「快速建造」；AI 作弊页与我方页对齐；界面更统一；移除「数值扫描」「全局参数」页。"
 }
