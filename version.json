@@ -1,5 +1,5 @@
 {
-  "version": "0.5.1",
+  "version": "0.5.2",
   "url": "https://pan.baidu.com/s/5mXP29dF_tfdu4ZQLko2UWQ",
   "notes": "修复太空遭遇战「快速建造」失效；「瞬时建造」更名为「快速建造」；AI 作弊页与我方页对齐；界面更统一；移除「数值扫描」「全局参数」页。"
 }
